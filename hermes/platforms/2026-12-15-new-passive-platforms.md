@@ -61,3 +61,12 @@ setup step), Hermes maintains files/copy.
 - Peerseek/Ko-fi/itch account creation = Guna step (browser, his login)
 - PayPal/Stripe connection = Guna's own account only, never chat
 - Publishing/listing go-ahead per platform after account exists
+
+## Overnight addendum 15 Dec 2026 (2nd cycle, Hermes)
+### 5. Fourthwall Free — NEW candidate [Certain, official pricing checked]
+- fourthwall.com/pricing — Free forever $0/mo; digital products 5% fee, 5 GB limit
+- Free .store domain, Instagram/TikTok/YouTube shop integrations, promo codes
+- Pro $15/mo removes digital fee — NOT taken (no-spend rule)
+- Flaw [Likely]: India payout route NOT verified in extract — confirm at signup
+  before listing; rank below existing Payhip (already live, also 5%).
+### REJECTED tonight: Sellfy — plans from $22/mo, 14-day trial only, no free-forever [Certain, official pricing]. Conflicts with ₹0-spend-until-first-earning.

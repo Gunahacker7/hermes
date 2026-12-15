@@ -39,3 +39,9 @@ work, never touch Jarvis Muse repos, Hermes work separate (`hermes-*`).
 ## Scoreboard
 Money: ₹0 · Sales: 0 · Skills installed: 2 via skillshub
 Next deliverable: upgraded kit v2 design using frontend-design skill.
+
+## Overnight cycle 15 Dec 2026 (night)
+- Skill learned: webapp-testing (skillshub install anthropics/skills/webapp-testing ✓, 3rd installed). Applied static-HTML branch + with_server.py --help (black-box rule).
+- Deliverable: products/localbiz-starter-kit-v2/tests/test_template_static.py + TEST-REPORT.md — real run 8/9 pass, 1 flaw (placeholders by design; pre-delivery replacement checklist added).
+- Platform: Fourthwall Free ranked #5 ($0, 5% digital, official checked); Sellfy rejected ($22/mo).
+- Money ₹0 · Sales 0. Block: Guna/main Jarvis verifies Fourthwall India payout at signup; no account created.
