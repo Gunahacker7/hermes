@@ -3,62 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Business Name — Tagline Here</title>
-<meta name="description" content="Replace with a one-line description: what you do, where, and who for.">
+<title>Your Business Name — honest local service in [Area]</title>
+<meta name="description" content="Replace this line: what you do, where you serve, and how to reach you fast.">
 <style>
-body{font-family:system-ui,Arial,sans-serif;margin:0;color:#222;line-height:1.55}
-header{background:#123a5f;color:#fff;padding:48px 20px;text-align:center}
-header h1{margin:0 0 8px;font-size:2rem}
-.cta{display:inline-block;background:#25d366;color:#06281a;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:14px}
-section{max-width:900px;margin:0 auto;padding:28px 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{border:1px solid #ddd;border-radius:10px;padding:16px}
-footer{background:#f4f4f4;text-align:center;padding:20px;font-size:.9rem}
+:root{
+  --shop-green:#14532d; --shop-green-deep:#0f3d21; --paper:#fbfaf6;
+  --board-yellow:#f5c518; --ink:#1c2420; --muted:#5b665f; --line:#d8ddd4;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.55}
+a:focus-visible{outline:3px solid var(--board-yellow);outline-offset:2px}
+.hero{background:var(--shop-green);color:#fff;padding:56px 20px 44px}
+.hero-inner{max-width:920px;margin:0 auto}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:0 0 14px;max-width:18ch}
+.hero p{font-size:1.1rem;max-width:52ch;margin:0 0 24px;color:#e6f0e8}
+.call-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-whatsapp{background:var(--board-yellow);color:#231a00;font-weight:700;
+  text-decoration:none;padding:14px 22px;border-radius:999px;font-size:1.05rem}
+.btn-call{color:#fff;border:2px solid #fff;text-decoration:none;
+  padding:12px 20px;border-radius:999px;font-weight:600}
+main{max-width:920px;margin:0 auto;padding:8px 20px 96px}
+section{padding:30px 0 6px;border-bottom:1px solid var(--line)}
+h2{font-family:Georgia,serif;font-size:1.55rem;margin:0 0 14px}
+.price-list{list-style:none;margin:0;padding:0}
+.price-list li{display:flex;justify-content:space-between;gap:16px;
+  padding:12px 0;border-bottom:1px dashed var(--line)}
+.price-list li:last-child{border-bottom:none}
+.price-list strong{font-weight:700}
+.price{white-space:nowrap;font-weight:700;color:var(--shop-green)}
+.why{list-style:none;margin:0;padding:0}
+.why li{padding:8px 0 8px 26px;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:16px;width:14px;height:3px;background:var(--board-yellow)}
+.review{padding:14px 0;border-bottom:1px dashed var(--line)}
+.review:last-child{border-bottom:none}
+.review p{margin:0 0 6px;font-size:1.05rem}
+.review span{color:var(--muted)}
+.contact p{margin:6px 0}
+footer{max-width:920px;margin:0 auto;padding:18px 20px 110px;color:var(--muted);font-size:.9rem}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;background:var(--shop-green-deep);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.sticky-bar a{display:block;text-align:center;background:#25d366;color:#052e16;
+  font-weight:800;text-decoration:none;padding:14px;border-radius:10px;font-size:1.05rem}
+@media(min-width:760px){.sticky-bar{display:none} main{padding-bottom:24px} footer{padding-bottom:24px}}
+@media(max-width:520px){.call-row{flex-direction:column;align-items:stretch}.call-row a{text-align:center}}
 </style>
 </head>
 <body>
-<header>
-<h1>Your Business Name</h1>
-<p>Tagline: quality service, honest price — serving [Area/City].</p>
-<!-- Replace the number with the owner's WhatsApp number (country code, digits only) -->
-<a class="cta" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Your Business Name — work done properly, near home.</h1>
+    <p>Replace this sentence with the real promise: what you do best,
+       which areas you serve, and why neighbours call you first.</p>
+    <div class="call-row">
+      <!-- WhatsApp: country code + number, digits only, no + or spaces -->
+      <a class="btn-whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">Message us on WhatsApp</a>
+      <a class="btn-call" href="tel:+91XXXXXXXXXX">Call [number]</a>
+    </div>
+  </div>
 </header>
 
-<section>
-<h2>Our Services</h2>
-<div class="grid">
-<div class="card"><h3>Service One</h3><p>What it includes, approximate price or "call for quote".</p></div>
-<div class="card"><h3>Service Two</h3><p>What it includes, approximate price or "call for quote".</p></div>
-<div class="card"><h3>Service Three</h3><p>What it includes, approximate price or "call for quote".</p></div>
+<main>
+  <section>
+    <h2>Services and prices</h2>
+    <ul class="price-list">
+      <li><span><strong>Service one</strong> — short plain description</span><span class="price">from ₹[ ]</span></li>
+      <li><span><strong>Service two</strong> — short plain description</span><span class="price">from ₹[ ]</span></li>
+      <li><span><strong>Service three</strong> — short plain description</span><span class="price">call for quote</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Why neighbours pick us</h2>
+    <ul class="why">
+      <li>Price confirmed before work starts — no surprises after.</li>
+      <li>Replies fast on WhatsApp, usually within the hour.</li>
+      <li>Local team — we come back if something needs fixing.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What customers say</h2>
+    <div class="review">
+      <p>“Add a real review here, with permission.”</p>
+      <span>— Customer name, area</span>
+    </div>
+    <div class="review">
+      <p>“Second real review. Link your Google reviews below.”</p>
+      <span>— Customer name, area</span>
+    </div>
+    <p><a href="https://maps.google.com/?q=Your+Business+Name" target="_blank" rel="noopener">Read our Google reviews / open directions</a></p>
+  </section>
+
+  <section class="contact">
+    <h2>Visit or contact</h2>
+    <p><strong>Address:</strong> [Street, Area, City — PIN]</p>
+    <p><strong>Hours:</strong> [days and timings]</p>
+    <p><strong>Phone:</strong> [number]</p>
+    <p><strong>Service area:</strong> [areas you cover]</p>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> Your Business Name · [Area, City]</footer>
+
+<div class="sticky-bar">
+  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">Message us on WhatsApp</a>
 </div>
-</section>
 
-<section>
-<h2>Why Choose Us</h2>
-<ul>
-<li>Local, trusted, easy to reach</li>
-<li>Clear pricing before work starts</li>
-<li>Fast response on WhatsApp</li>
-</ul>
-</section>
-
-<section>
-<h2>Customer Reviews</h2>
-<div class="grid">
-<div class="card"><p>"Short real review from a happy customer."</p><strong>— Name, Area</strong></div>
-<div class="card"><p>"Another real review. Link your Google reviews here."</p><strong>— Name, Area</strong></div>
-</div>
-</section>
-
-<section>
-<h2>Visit / Contact</h2>
-<p>Address: [Street, Area, City — PIN]<br>
-Phone: [number]<br>
-Hours: [Mon–Sat, timings]</p>
-<p><a href="https://maps.google.com/?q=Your+Business+Name" target="_blank" rel="noopener">Open in Google Maps</a></p>
-</section>
-
-<footer>© <span id="y"></span> Your Business Name. All rights reserved.</footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
