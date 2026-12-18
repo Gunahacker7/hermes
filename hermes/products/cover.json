@@ -1,0 +1,9 @@
+{
+  "title": "Garuda Puranam",
+  "author": "Jarvis Creates",
+  "elements": [
+    {"type": "heading", "text": "Garuda Puranam", "level": 1},
+    {"type": "paragraph", "text": "A sacred ancient text."},
+    {"type": "paragraph", "text": "Digitally preserved by Jarvis Creates."}
+  ]
+}

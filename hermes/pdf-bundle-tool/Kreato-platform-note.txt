@@ -1,0 +1,9 @@
+Kreato (kreato.co.in)
+- India-focused: UPI payments, INR pricing, Indian bank payouts
+- Free to start: no setup fee, no monthly fee
+- 5% platform fee on sales (GST applies)
+- Payouts every Friday once balance reaches ₹100
+- No card required to sign up (UPI only)
+- File size limit: 500 MB per upload
+- Perfect for Jarvis Creates: ebooks, activity books, prompts, colouring books
+- Verdict: [Candidate] Free tier, India-optimized, low fee
